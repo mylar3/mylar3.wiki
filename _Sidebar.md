@@ -18,6 +18,7 @@
 ---
 
 **Troubleshooting**
+* [[Common Errors / Problems]]
 * [[Where Mylar gets the metadata from]]
 * [[The mismatched status]]
 * [[Moving to a new filesystem]]
