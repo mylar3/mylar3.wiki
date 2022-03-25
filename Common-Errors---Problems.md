@@ -14,7 +14,7 @@ If you start Mylar using a [command line](#cli), or if you cannot set it via the
 
 <a name="config"></a>
 ### Config.ini Setting
-> With Mylar not runnig, open your config.ini in your favorite editor and find the ``clear_provider_table`` in the _[General]_ section of the ini, and set it to ``True``. 
+> With Mylar not running, open your config.ini in your favourite editor and find the ``clear_provider_table`` in the _[General]_ section of the ini, and set it to ``True``. 
 
 > If it doesn't exist, either start Mylar and shut it down so it can create it, or just add it to the _[General]_ section of the config.ini manually (``clear_provider_table = True``) and then start up Mylar.
 
