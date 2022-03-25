@@ -1,5 +1,5 @@
 ## On startup I get an error about:
-<a name="provider searches"></a>
+<a name="provider_searches"></a>
 ```sqlite3.IntegrityError: UNIQUE constraint failed: provider_searches.provider```
 
 There are 2 ways to fix this as it is due to a corrupted table of previous entries that were not being handled correctly. 
