@@ -23,3 +23,27 @@ When it starts in either situation, it will perform the following in sequence:
 - remove the provider_searches table and then recreate a blank table
 - change the ini value to False if it was set
 - restart Mylar using your normal settings so you can keep on truckin'
+
+***
+
+## Comictagger won't tag after updating (master: v0.6.6 / py3-dev: March 19th+) :
+<a name="ct"></a>
+This could be possibly one of two problems:
+
+### requirements.txt update required
+> An addition to the requirements.txt file went in at this point to help with some CT tagging problems.
+
+> The additional item is user_agent2 - which can be done either by:
+
+> py -m pip install user_agent2
+
+> OR
+
+> py -m pip install -r requirements.
+
+### cbr2cbz failure
+> It's possible that the ``cbr2cbz_only`` value in the config.ini has been mistakingly set to a value of ``True``.
+
+> If metatagging is enabled, the ``cbr2cbz_only`` option should be set to a value of ``False``. 
+
+> The conversion is automatic when metatagging is enabled, and having the value set to ``True`` would over-ride any tagging options with it enabled it's **only** converting cbr to cbz.
