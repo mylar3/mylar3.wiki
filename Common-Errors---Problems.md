@@ -59,7 +59,7 @@ This could be possibly one of two problems:
 
 ***
 
->(docker users should just need to update unless you're running Hotio) 
+>(docker users should just need to update unless you're running Hotio - see [here](https://github.com/hotio/mylar3/issues/11) ) 
 
 ### cbr2cbz failure
 > It's possible that the ``cbr2cbz_only`` value in the config.ini has been mistakingly set to a value of ``True``.
