@@ -55,7 +55,7 @@ This could be possibly one of two problems:
 
 > OR
 
-> py -m pip install -r requirements.
+> py -m pip install -r requirements.txt
 
 ***
 
