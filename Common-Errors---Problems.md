@@ -33,13 +33,33 @@ This could be possibly one of two problems:
 ### requirements.txt update required
 > An addition to the requirements.txt file went in at this point to help with some CT tagging problems.
 
-> The additional item is user_agent2 - which can be done either by:
+> The additional item is user_agent2 - which can added be doing:
+
+***
+
+> On *nix-based OS:
+
+> pip install -r requirements.txt
+
+> OR
+
+> pip install user_agent2
+
+>
+
+***
+
+> On Windows:
 
 > py -m pip install user_agent2
 
 > OR
 
 > py -m pip install -r requirements.
+
+***
+
+>(docker users should just need to update unless you're running Hotio) 
 
 ### cbr2cbz failure
 > It's possible that the ``cbr2cbz_only`` value in the config.ini has been mistakingly set to a value of ``True``.
