@@ -1,6 +1,6 @@
 ## Requirements
 - At least Python version 3.8.1 - most heavily tested with 3.9.4 (2.x is not supported). If you don't want to bork your system (ie. *nix), read about [pyenv](https://github.com/pyenv/pyenv).
-- Unrar (linux/MacOS) or winRaR (windows) are required for ComicTagger integration to work. If Unrar/winRaR is not in the system path, the full path to the binary must be specified in the `rar_exe_path` field in **.ComicTagger/settings** located in either the root of Mylar or the user's home directory.
+- Unrar (linux/MacOS) or unRaR/winRaR (windows) are required for ComicTagger integration to work. If Unrar/winRaR is not in the system path, the full path to the binary must be specified in the `rar_exe_path` field in **.ComicTagger/settings** located in either the root of Mylar or the user's home directory.
 - ComicVine API key (found [here](https://comicvine.gamespot.com/api/)) - program will have limited to no functionality without it
 
 ## Installation
