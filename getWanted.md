@@ -24,16 +24,44 @@ response Type: json
 
 `http://localhost:8090/api?cmd=getWanted&issues=True&apikey=<apikey>`
 ```JSON
- {
+{
   "success": true, 
-  "data": "{'issues': [{'ComicID': '83838', 'IssueID': '891919', 'ComicName': 'Damage', 'Issue_Number': '1']}"
- }
+  "data": {
+    "issues": [
+      {
+        "ComicID": "83838",
+        "IssueID": "891919",
+        "ComicName": "Damage",
+        "Issue_Number": "1"
+      }
+    ],
+  }
+}
 ```
 
 `http://localhost:8090/api?cmd=getWanted&issues=True&annuals=True&apikey=<apikey>`
 ```JSON
- {
+{
   "success": true, 
-  "data": "{'issues': [{'ComicID': '83838', 'IssueID': '891919', 'ComicName': 'Damage'], 'annuals': [{'ComicID': '18191', 'IssueID': '828291', 'ComicName': 'Damage Annual', 'Issue_Number': '1', 'SeriesName': 'Damage', 'SeriesComicID': '83838'}]}"
- }
+  "data": {
+    "issues": [
+      {
+        "ComicID": "83838",
+        "IssueID": "891919",
+        "ComicName": "Damage",
+        "Issue_Number": "1"
+      }
+    ],
+    "annuals": [
+      {
+        "ComicID": "18191",
+        "IssueID": "828291",
+        "ComicName": "Damage Annual",
+        "Issue_Number": "1",
+        "SeriesName": "Damage",
+        "SeriesComicID": "83838"
+       }
+    ]
+  }
+}
 ```
