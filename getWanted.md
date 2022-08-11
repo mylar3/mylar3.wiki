@@ -12,7 +12,7 @@
 **Additional Information**:
 
 * Not including the argument assumes a value of ``false``
-* If no arguments are provided, issues and annuals will be returned as if it was set to ``true``
+* If no arguments are provided, issues and annuals will be returned
 * Annual response is dependent on if Annual Integration is enabled.
 
 response Type: json
