@@ -20,7 +20,7 @@
 
 response Type: json
 
-**example call (with response):**
+**example call (with small response - more variables are present, just listing a few for examples):**
 
 `http://localhost:8090/api?cmd=getWanted&issues=True&apikey=<apikey>`
 ```JSON
