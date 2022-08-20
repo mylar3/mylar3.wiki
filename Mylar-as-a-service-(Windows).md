@@ -1,6 +1,6 @@
 # Setting up Mylar as a service on Windows
 
-1.  Download [Non-Sucking Service Manager (NSSM)](https://nssm.cc/download) (either 32 or 64-bit pre-release version), and drop the exe into your _C:/Windows/System3_2 folder so it can be called from anywhere. Alternatively, you can download it to a specific location and add it to your path or just run it from that location each time.
+1.  Download [Non-Sucking Service Manager (NSSM)](https://nssm.cc/download) (either 32 or 64-bit pre-release version), and drop the exe into your _C:/Windows/System32_ folder so it can be called from anywhere. Alternatively, you can download it to a specific location and add it to your path or just run it from that location each time.
 
 2. Open an Elevated cmd prompt (run as administrator), then type in:``nssm install Mylar``.
 
