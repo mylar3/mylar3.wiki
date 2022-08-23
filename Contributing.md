@@ -43,3 +43,5 @@ Helping someone, whether it's on the [forums](https://forum.mylarcomics.com/), [
 While it's not necessary, it's obviously very much appreciated as we incur expenses for server and associated domain costs.
  
 You can find our available donation links within the configuration page of the application.
+
+(unless you're Grayson's friends) 
