@@ -22,28 +22,28 @@ response Type: json
 
 **example calls (with responses):**
 
-`http://localhost:8090/api?cmd=regenerateCovers&comicid=missing&apikey=<apikey>`
+`http://localhost:8090/api?cmd=regenerateCovers&id=missing&apikey=<apikey>`
 ```JSON
  {
   "success": true, 
   "data": "RegenerateCovers successfully submitted for 55 series."
  }
 ```
-`http://localhost:8090/api?cmd=regenerateCovers&comicid=all&apikey=<apikey>`
+`http://localhost:8090/api?cmd=regenerateCovers&id=all&apikey=<apikey>`
 ```JSON
 {
  "success": true, 
  "data": "RegenerateCovers successfully submitted for 1064 series."
 }
 ```
-`http://localhost:8090/api?cmd=regenerateCovers&comicid=38911&apikey=<apikey>`
+`http://localhost:8090/api?cmd=regenerateCovers&id=38911&apikey=<apikey>`
 ```JSON
 {
  "success": true, 
  "data": "RegenerateCovers successfully submitted for 1 series."
 }
 ```
-`http://localhost:8090/api?cmd=regenerateCovers&comicid=[(38911,38912,47182,83891,112191)]&apikey=<apikey>`
+`http://localhost:8090/api?cmd=regenerateCovers&id=[(38911,38912,47182,83891,112191)]&apikey=<apikey>`
 ```JSON
 {
  "success": true, 
