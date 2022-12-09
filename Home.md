@@ -5,6 +5,7 @@
 * [[Tips and Tricks]]
 * [[Upgrading from the evilhero version]]
 * [[Mylar as a service (Windows)]]
+* [[Auto-Backups]]
 
 ### Post-Processing ###
 * [[CDH or ComicRN]]
