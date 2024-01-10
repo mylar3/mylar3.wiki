@@ -12,6 +12,7 @@ _(documentation to follow...)_
 * [[getHistory]]
 * [[getLogs]]
 * [[getAPI]]
+* [[listAnnualSeries]]
 * [[clearLogs]]
 * [[findComic]]
 * [[addComic]]
