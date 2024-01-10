@@ -1,8 +1,9 @@
 # [API] listAnnualSeries
 
-**action**: Returns listing of annuals present within watchlist (with annual integration)
+**action**: Returns listing of Annuals present within watchlist (with annual integration)
 
-            **Note** will return all annuals attached to a series, whether the files are present or not - see @show_downloaded for filtering
+    **Note** will return all annuals attached to a series, whether the files are present or not 
+             see optional arguement: show_downloaded for filtering
 
 **restrictions**:
 * argument provided will restrict the data-set.
