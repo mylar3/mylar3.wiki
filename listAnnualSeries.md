@@ -12,15 +12,13 @@
 **argument required**
 _(only one may be chosen)_:
 
-* ``list_issues`` --> (True/False) --> return annuals listed as individual items
+* ``list_issues`` --> return annuals listed as individual items
 
-* ``group_series`` --> (True/False) --> return annuals grouped by (parent) series comicid
-
-* ``recreate`` --> (True/False) --> recreates annuals as individual series (Annual Integration is off after being enabled)
+* ``group_series`` --> return annuals grouped by (parent) series comicid
 
 **further allowed arguments**
 
-* ``show_downloaded`` --> (True/False) --> filter annuals by if they are physically present (True) / regardless of physical presence (False)
+* ``show_downloaded`` --> filter annuals by if they are physically present
 
 response Type: json
 
@@ -44,7 +42,7 @@ response Type: json
  "data": {"91738": [{"series": "Aquaman", "annualname": "Aquaman Annual", "annualcomicid": "106491", "issueid": 643006, "filename": "aquaman annual - crownspire 001 (2018).cbz", "issuenumber": "1"}], "75536": [{"series": "Grayson", "annualname": "Grayson Annual", "annualcomicid": "78997", "issueid": 474563, "filename": "Grayson Annual 001 (2014).cbz", "issuenumber": "1"}]}
 }
 ```
-`http://localhost:8090/api?cmd=listAnnualSeries&group_series=True&apikey=<apikey>`
+`http://localhost:8090/api?cmd=listAnnualSeries&group_series&apikey=<apikey>`
 ```JSON
 {"success": true, 
  "data": {"91738": [{"series": "Aquaman", "annualname": "Aquaman Annual", "annualcomicid": "106491", "issueid": 643006, "filename": "aquaman annual - crownspire 001 (2018).cbz", "issuenumber": "1"}, {"series": "Aquaman", "annualname": "Aquaman Annual", "annualcomicid": "106491", "issueid": 723822, "filename": null, "issuenumber": "2"}], "75536": [{"series": "Grayson", "annualname": "Grayson Annual", "annualcomicid": "78997", "issueid": 474563, "filename": "Grayson Annual 001 (2014).cbz", "issuenumber": "1"}]}
