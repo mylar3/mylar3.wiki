@@ -13,7 +13,7 @@ Example: Print series with Continuing Status
         "volume": null,
         "booktype": "Print",
         "collects": null,
-        "ComicImage": "https://comicvine.gamespot.com/a/uploads/scale_large/6/67663/7921530-01.jpg",
+        "comic_image": "https://comicvine.gamespot.com/a/uploads/scale_large/6/67663/7921530-01.jpg",
         "total_issues": 1,
         "publication_run": "June 2021 - Present",
         "status": "Continuing"
@@ -66,7 +66,7 @@ Example: TPB with collects values
              "issues": "#0 & 8"
            }
          ],
-         "ComicImage":"https://comicvine1.cbsistatic.com/uploads/scale_large/6/67663/6477329-01.jpg",
+         "comic_image":"https://comicvine1.cbsistatic.com/uploads/scale_large/6/67663/6477329-01.jpg",
          "total_issues":1,
          "publication_run":"June 2018 - June 2018",
          "status":"Ended"
@@ -88,7 +88,7 @@ Example: Ended status with print booktype and volume present
          "volume":5,
          "booktype":"Print",
          "collects":null,
-         "ComicImage":"https://comicvine.gamespot.com/a/uploads/scale_large/6/67663/2083416-01.jpg",
+         "comic_image":"https://comicvine.gamespot.com/a/uploads/scale_large/6/67663/2083416-01.jpg",
          "total_issues":55,
          "publication_run":"November 2011 - July 2016",
          "status":"Ended"
