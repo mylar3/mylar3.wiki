@@ -98,6 +98,7 @@
    }
  }
 }
+```
 
 ### Changelog from 1.0.1 to 1.0.2 ###
 - changed metadata object name from ```comicImage``` to ```comic_image```.
